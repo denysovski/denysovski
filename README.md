@@ -118,7 +118,7 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
     <td width="50%" valign="top">
       <a href="https://github.com/denysovski/ProUI"><img src="assets/proui.jpg" width="100%" alt="PROUI"></a>
       <h3>PROUI</h3>
-      <p>A skill for Claude and other coding agents that builds websites the way a designer works: questions first, a direction you choose, a design system, then 20 review passes against 759 rules in 28 rulebooks. Ships 30 plain effects, 30 motion briefs, landing page and persuasion guides, and checks the 50 security holes of vibe-coded apps.</p>
+      <p>A skill for Claude and other coding agents that builds websites the way a designer works: questions first, a direction you choose, a design system, then 20 review passes against 761 rules in 28 rulebooks. Ships 52 plain effects, 63 motion briefs, landing page and persuasion guides, and checks the 50 security holes of vibe-coded apps.</p>
       <p><b>Markdown · Agent skill · GSAP · Motion</b></p>
       <p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
