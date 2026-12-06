@@ -148,6 +148,21 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 
 <br>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://denysovski.github.io/BONED/"><img src="assets/bone.jpg" width="100%" alt="BONE"></a>
+      <h3>BONE</h3>
+      <p>Showcase website for three home robots. Big Swiss type in black and signal red, a pixel hover that breaks the hero into binary blocks, a zoom through the logo, circuit traces that draw themselves and page changes without reloads.</p>
+      <p><b>HTML · CSS · JavaScript · GSAP · Lenis</b></p>
+      <p><a href="https://denysovski.github.io/BONED/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BONED" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<br>
+
 More graphic design work on [Behance](https://www.behance.net/denysovski).
 
 ## Music and YouTube
