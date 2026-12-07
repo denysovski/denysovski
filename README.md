@@ -160,7 +160,7 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
     <td width="50%" valign="top">
       <a href="https://denysovski.github.io/SHAPEIT/"><img src="assets/shapeit.jpg" width="100%" alt="SHAPEIT"></a>
       <h3>SHAPEIT</h3>
-      <p>Free library of 850 original shapes: liquid nodes, flowers, stars, swirls, loops, arrows, cubes and geometric marks. Recolour them with a gradient editor, then copy the SVG, download SVG, PNG or JPG in any size, or embed them.</p>
+      <p>Free library of 1300 original shapes: liquid nodes, Y2K sparkles, flowers, globes, blobs, arrows, cubes and geometric marks. Recolour them with a gradient editor, then copy the SVG, download SVG, PNG or JPG in any size, or embed them.</p>
       <p><b>HTML · CSS · JavaScript · SVG · Lenis</b></p>
       <p><a href="https://denysovski.github.io/SHAPEIT/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/SHAPEIT" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
