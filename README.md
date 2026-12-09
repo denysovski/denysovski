@@ -106,24 +106,15 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/VaultX/"><img src="assets/vaultx.jpg" width="100%" alt="VAULTX"></a>
-      <h3>VAULTX</h3>
-      <p>Black and white dystopian streetwear store. Video hero with tracker boxes on the clothes, shop with filters, a drop page, accounts in the browser and a custom checkout.</p>
-      <p><b>React · TypeScript · Vite · Canvas</b></p>
-      <p><a href="https://denysovski.github.io/VaultX/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/VaultX" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/denysovski/ProUI"><img src="assets/proui.jpg" width="100%" alt="PROUI"></a>
-      <h3>PROUI</h3>
-      <p>A skill for Claude and other coding agents that builds websites the way a designer works: questions first, a direction you choose, a design system, then 20 review passes against 761 rules in 28 rulebooks. Ships 52 plain effects, 63 motion briefs, landing page and persuasion guides, and checks the 50 security holes of vibe-coded apps.</p>
-      <p><b>Markdown · Agent skill · GSAP · Motion</b></p>
-      <p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-  </tr>
-</table>
+### PROUI
+
+<a href="https://github.com/denysovski/ProUI"><img src="assets/proui.jpg" width="100%" alt="PROUI"></a>
+
+A skill for Claude and other coding agents that builds websites the way a designer works: questions first, a direction you choose, a design system, then 20 review passes against 766 rules in 28 rulebooks. Ships 52 plain effects, 63 motion briefs, landing page and persuasion guides, and checks the 50 security holes of vibe-coded apps.
+
+**Markdown · Agent skill · GSAP · Motion**
+
+<p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
 
 <br>
 
