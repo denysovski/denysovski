@@ -108,7 +108,7 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 
 ### PROUI
 
-<a href="https://github.com/denysovski/ProUI"><img src="assets/proui.jpg" width="100%" alt="PROUI"></a>
+<a href="https://github.com/denysovski/ProUI"><img src="assets/proui-cover.jpg" width="100%" alt="PROUI"></a>
 
 A skill for Claude and other coding agents that builds websites the way a designer works: questions first, a direction you choose, a design system, then 20 review passes against 766 rules in 28 rulebooks. Ships 52 plain effects, 63 motion briefs, landing page and persuasion guides, and checks the 50 security holes of vibe-coded apps.
 
