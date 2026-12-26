@@ -22,7 +22,7 @@ Currently studying **Web Technologies at UPCE** while actively taking on freelan
 
 ## Tech Stack
 
-- **Frontend** — React, TypeScript, JavaScript, Next.js, Vite, Tailwind CSS, GSAP, Three.js, HTML5, CSS3
+- **Frontend** — React, TypeScript, JavaScript, Next.js, Astro, Vite, Tailwind CSS, GSAP, Three.js, HTML5, CSS3
 - **Design** — Figma, Adobe Photoshop, Canva
 - **AI & Tools** — Claude, AntiGravity, Cursor, Visual Studio Code, GitHub Copilot
 - **Other** — Networking, Cybersecurity basics, Database design, UML, Technical documentation, Agile
@@ -53,11 +53,11 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
       <p><a href="https://denysovski.github.io/ModernityRay/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ModernityRay" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/KondoruArch/"><img src="assets/kondoru.jpg" width="100%" alt="KONDORU"></a>
-      <h3>KONDORU</h3>
-      <p>Editorial property and architecture site. 18 residences with detail pages, client-side search and a full SEO layer.</p>
-      <p><b>Next.js · React · TypeScript · Tailwind</b></p>
-      <p><a href="https://denysovski.github.io/KondoruArch/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/KondoruArch" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <a href="https://denysovski.github.io/Aurora/"><img src="assets/aurora.jpg" width="100%" alt="AURORA"></a>
+      <h3>AURORA</h3>
+      <p>Website for a studio that finds land by the ocean and builds timber houses on it. 18 projects with their own data sheets, a clicked photo that grows into the next page, a different grid for every category and a contact page that starts with one question.</p>
+      <p><b>Astro · TypeScript · GSAP · Lenis</b></p>
+      <p><a href="https://denysovski.github.io/Aurora/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/Aurora" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
   </tr>
 </table>
@@ -88,11 +88,11 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/CheckIt/"><img src="assets/check-it.jpg" width="100%" alt="CHECK IT"></a>
-      <h3>CHECK IT</h3>
-      <p>Calm daily checklist with a week planner, calendar, mood journal, notes, stats and weekly recaps. Runs fully in the browser, no tracking.</p>
-      <p><b>JavaScript · Motion · Lenis · PWA</b></p>
-      <p><a href="https://denysovski.github.io/CheckIt/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/CheckIt" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <a href="https://agensi.io/skills/proui"><img src="assets/proui-780.jpg" width="100%" alt="PROUI"></a>
+      <h3>PROUI</h3>
+      <p>A skill for Claude and other coding agents that builds websites the way a designer works. A script leads the agent through twelve steps, from questions and direction to a browser check, against 780 rules in 28 rulebooks.</p>
+      <p><b>Markdown · Agent skill · Node.js · Playwright</b></p>
+      <p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://denysovski.github.io/ReRoot/"><img src="assets/reroot.jpg" width="100%" alt="RE:ROOT"></a>
@@ -106,15 +106,15 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 
 <br>
 
-### PROUI
+### BRANDIT APP STUDIO
 
-<a href="https://github.com/denysovski/ProUI"><img src="assets/proui-cover.jpg" width="100%" alt="PROUI"></a>
+<a href="https://brandit-omega.vercel.app/"><img src="assets/brandit-app.jpg" width="100%" alt="BRANDIT APP STUDIO"></a>
 
-A skill for Claude and other coding agents that builds websites the way a designer works: questions first, a direction you choose, a design system, then 20 review passes against 766 rules in 28 rulebooks. Ships 52 plain effects, 63 motion briefs, landing page and persuasion guides, and checks the 50 security holes of vibe-coded apps.
+Web app for social media posts that look like your brand. Pick one of 585 templates or a pack of matching posts, put in your photo, logo, colours and fonts, and export it for 13 formats as PNG or SVG. The editor has layers, rulers and guides, and everything runs in the browser. The app is a paid product, so the repository is a showcase and the source code is private.
 
-**Markdown · Agent skill · GSAP · Motion**
+**HTML · CSS · JavaScript · Vercel**
 
-<p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+<p><a href="https://brandit-omega.vercel.app/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BrandItApp" title="Repository"><img src="assets/buttons/repo-white.svg" height="32" alt="Repository"></a></p>
 
 <br>
 
@@ -128,11 +128,11 @@ A skill for Claude and other coding agents that builds websites the way a design
       <p><a href="https://denysovski.github.io/HMOTA/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/HMOTA" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/BrandIt/studio/"><img src="assets/brandit.jpg" width="100%" alt="BRANDIT STUDIO"></a>
-      <h3>BRANDIT STUDIO</h3>
-      <p>Browser studio for social media ads. 602 templates in 13 formats, 86 fonts, an editor with layers, rulers and magnetic guides, 36 packs of matching posts, projects and brands, all saved in the browser.</p>
-      <p><b>HTML · CSS · JavaScript · Container queries</b></p>
-      <p><a href="https://denysovski.github.io/BrandIt/studio/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BrandIt" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <a href="https://denysovski.github.io/BONED/"><img src="assets/bone.jpg" width="100%" alt="BONE"></a>
+      <h3>BONE</h3>
+      <p>Showcase website for three home robots. Big Swiss type in black and signal red, a pixel hover that breaks the hero into binary blocks, a zoom through the logo, circuit traces that draw themselves and page changes without reloads.</p>
+      <p><b>HTML · CSS · JavaScript · GSAP · Lenis</b></p>
+      <p><a href="https://denysovski.github.io/BONED/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BONED" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
   </tr>
 </table>
@@ -142,18 +142,18 @@ A skill for Claude and other coding agents that builds websites the way a design
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/BONED/"><img src="assets/bone.jpg" width="100%" alt="BONE"></a>
-      <h3>BONE</h3>
-      <p>Showcase website for three home robots. Big Swiss type in black and signal red, a pixel hover that breaks the hero into binary blocks, a zoom through the logo, circuit traces that draw themselves and page changes without reloads.</p>
-      <p><b>HTML · CSS · JavaScript · GSAP · Lenis</b></p>
-      <p><a href="https://denysovski.github.io/BONED/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BONED" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://denysovski.github.io/SHAPEIT/"><img src="assets/shapeit.jpg" width="100%" alt="SHAPEIT"></a>
       <h3>SHAPEIT</h3>
       <p>Free library of 1300 original shapes: liquid nodes, Y2K sparkles, flowers, globes, blobs, arrows, cubes and geometric marks. Recolour them with a gradient editor, then copy the SVG, download SVG, PNG or JPG in any size, or embed them.</p>
       <p><b>HTML · CSS · JavaScript · SVG · Lenis</b></p>
       <p><a href="https://denysovski.github.io/SHAPEIT/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/SHAPEIT" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://denysovski.github.io/Geoloa/"><img src="assets/geoloa.jpg" width="100%" alt="GEOLOA"></a>
+      <h3>GEOLOA</h3>
+      <p>Website concept for a Czech company that maps and protects water. The wordmark rises from behind a hill, service cards stack as you scroll, a map shows rivers and branches, and every page is prerendered.</p>
+      <p><b>Vite · JavaScript · GSAP · Lenis</b></p>
+      <p><a href="https://denysovski.github.io/Geoloa/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/Geoloa" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
   </tr>
 </table>
