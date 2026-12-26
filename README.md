@@ -88,11 +88,11 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/ModernityRay/"><img src="assets/courtsy.jpg" width="100%" alt="COURTSY"></a>
+      <a href="https://denysovski.github.io/CourtSy/"><img src="assets/courtsy.jpg" width="100%" alt="COURTSY"></a>
       <h3>COURTSY</h3>
       <p>Website and booking system for a private sport club. Memberships, booking, events, e-shop and a checkout.</p>
       <p><b>React · Vite · Router · Framer Motion</b></p>
-      <p><a href="https://denysovski.github.io/ModernityRay/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ModernityRay" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <p><a href="https://denysovski.github.io/CourtSy/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/CourtSy" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://denysovski.github.io/HMOTA/"><img src="assets/hmota.jpg" width="100%" alt="HMOTA"></a>
