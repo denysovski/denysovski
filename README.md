@@ -46,11 +46,11 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/ModernityRay/"><img src="assets/courtsy.jpg" width="100%" alt="COURTSY"></a>
-      <h3>COURTSY</h3>
-      <p>Website and booking system for a private sport club. Memberships, booking, events, e-shop and a checkout.</p>
-      <p><b>React · Vite · Router · Framer Motion</b></p>
-      <p><a href="https://denysovski.github.io/ModernityRay/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ModernityRay" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <a href="https://denysovski.github.io/Geoloa/"><img src="assets/geoloa.jpg" width="100%" alt="GEOLOA"></a>
+      <h3>GEOLOA</h3>
+      <p>Website concept for a Czech company that maps and protects water. The wordmark rises from behind a hill, service cards stack as you scroll, a map shows rivers and branches, and every page is prerendered.</p>
+      <p><b>Vite · JavaScript · GSAP · Lenis</b></p>
+      <p><a href="https://denysovski.github.io/Geoloa/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/Geoloa" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://denysovski.github.io/Aurora/"><img src="assets/aurora.jpg" width="100%" alt="AURORA"></a>
@@ -67,65 +67,11 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/KDermaDentist/"><img src="https://github.com/user-attachments/assets/86b5cf1b-3bbe-41c8-960a-4668052c8478" width="100%" alt="K-DERMA"></a>
-      <h3>K-DERMA</h3>
-      <p>Brand identity, web design and development for an orthodontic clinic, with an admin dashboard for articles.</p>
-      <p><b>React · TypeScript · Tailwind · Express</b></p>
-      <p><a href="https://denysovski.github.io/KDermaDentist/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/KDermaDentist" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/TeslaFuturistic/"><img src="assets/tesla-futuristic.jpg" width="100%" alt="TESLAX"></a>
-      <h3>TESLAX</h3>
-      <p>Unofficial concept product page. Vehicle showcase, energy ecosystem, performance panels and a test drive flow.</p>
-      <p><b>React · Vite · Tailwind CSS · GSAP</b></p>
-      <p><a href="https://denysovski.github.io/TeslaFuturistic/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/TeslaFuturistic" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://agensi.io/skills/proui"><img src="assets/proui-780.jpg" width="100%" alt="PROUI"></a>
-      <h3>PROUI</h3>
-      <p>A skill for Claude and other coding agents that builds websites the way a designer works. A script leads the agent through twelve steps, from questions and direction to a browser check, against 780 rules in 28 rulebooks.</p>
-      <p><b>Markdown · Agent skill · Node.js · Playwright</b></p>
-      <p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://denysovski.github.io/ReRoot/"><img src="assets/reroot.jpg" width="100%" alt="RE:ROOT"></a>
       <h3>RE:ROOT</h3>
       <p>Private habit tracker for quitting bad habits. Daily check-ins, streak and urge charts, diary and reminders.</p>
       <p><b>HTML · CSS · JavaScript · PWA</b></p>
       <p><a href="https://denysovski.github.io/ReRoot/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ReRoot" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-### BRANDIT APP STUDIO
-
-<a href="https://brandit-omega.vercel.app/"><img src="assets/brandit-app.jpg" width="100%" alt="BRANDIT APP STUDIO"></a>
-
-Web app for social media posts that look like your brand. Pick one of 585 templates or a pack of matching posts, put in your photo, logo, colours and fonts, and export it for 13 formats as PNG or SVG. The editor has layers, rulers and guides, and everything runs in the browser. The app is a paid product, so the repository is a showcase and the source code is private.
-
-**HTML · CSS · JavaScript · Vercel**
-
-<p><a href="https://brandit-omega.vercel.app/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BrandItApp" title="Repository"><img src="assets/buttons/repo-white.svg" height="32" alt="Repository"></a></p>
-
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/HMOTA/"><img src="assets/hmota.jpg" width="100%" alt="HMOTA"></a>
-      <h3>HMOTA</h3>
-      <p>Architecture studio website. A building that assembles itself as you scroll, from plan to section, massing, material and evening light, plus a 3D map of the studio's work across Czechia.</p>
-      <p><b>Next.js · React Three Fiber · GSAP · Lenis</b></p>
-      <p><a href="https://denysovski.github.io/HMOTA/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/HMOTA" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://denysovski.github.io/BONED/"><img src="assets/bone.jpg" width="100%" alt="BONE"></a>
@@ -142,6 +88,60 @@ Web app for social media posts that look like your brand. Pick one of 585 templa
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://denysovski.github.io/HMOTA/"><img src="assets/hmota.jpg" width="100%" alt="HMOTA"></a>
+      <h3>HMOTA</h3>
+      <p>Architecture studio website. A building that assembles itself as you scroll, from plan to section, massing, material and evening light, plus a 3D map of the studio's work across Czechia.</p>
+      <p><b>Next.js · React Three Fiber · GSAP · Lenis</b></p>
+      <p><a href="https://denysovski.github.io/HMOTA/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/HMOTA" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://denysovski.github.io/KDermaDentist/"><img src="https://github.com/user-attachments/assets/86b5cf1b-3bbe-41c8-960a-4668052c8478" width="100%" alt="K-DERMA"></a>
+      <h3>K-DERMA</h3>
+      <p>Brand identity, web design and development for an orthodontic clinic, with an admin dashboard for articles.</p>
+      <p><b>React · TypeScript · Tailwind · Express</b></p>
+      <p><a href="https://denysovski.github.io/KDermaDentist/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/KDermaDentist" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://denysovski.github.io/TeslaFuturistic/"><img src="assets/tesla-futuristic.jpg" width="100%" alt="TESLAX"></a>
+      <h3>TESLAX</h3>
+      <p>Unofficial concept product page. Vehicle showcase, energy ecosystem, performance panels and a test drive flow.</p>
+      <p><b>React · Vite · Tailwind CSS · GSAP</b></p>
+      <p><a href="https://denysovski.github.io/TeslaFuturistic/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/TeslaFuturistic" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://agensi.io/skills/proui"><img src="assets/proui-780.jpg" width="100%" alt="PROUI"></a>
+      <h3>PROUI</h3>
+      <p>A skill for Claude and other coding agents that builds websites the way a designer works. A script leads the agent through twelve steps, from questions and direction to a browser check, against 780 rules in 28 rulebooks.</p>
+      <p><b>Markdown · Agent skill · Node.js · Playwright</b></p>
+      <p><a href="https://agensi.io/skills/proui"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ProUI" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### BRANDIT APP STUDIO
+
+<a href="https://brandit-omega.vercel.app/studio/"><img src="assets/brandit-library.jpg" width="100%" alt="BRANDIT APP STUDIO"></a>
+
+Web app for social media posts that look like your brand. Pick one of 585 templates or a pack of matching posts, put in your photo, logo, colours and fonts, and export it for 13 formats as PNG or SVG. The editor has layers, rulers and guides, and everything runs in the browser. The app is a paid product, so the repository is a showcase and the source code is private.
+
+**HTML · CSS · JavaScript · Vercel**
+
+<p><a href="https://brandit-omega.vercel.app/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BrandItApp" title="Repository"><img src="assets/buttons/repo-white.svg" height="32" alt="Repository"></a></p>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://denysovski.github.io/SHAPEIT/"><img src="assets/shapeit.jpg" width="100%" alt="SHAPEIT"></a>
       <h3>SHAPEIT</h3>
       <p>Free library of 1300 original shapes: liquid nodes, Y2K sparkles, flowers, globes, blobs, arrows, cubes and geometric marks. Recolour them with a gradient editor, then copy the SVG, download SVG, PNG or JPG in any size, or embed them.</p>
@@ -149,11 +149,11 @@ Web app for social media posts that look like your brand. Pick one of 585 templa
       <p><a href="https://denysovski.github.io/SHAPEIT/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/SHAPEIT" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/Geoloa/"><img src="assets/geoloa.jpg" width="100%" alt="GEOLOA"></a>
-      <h3>GEOLOA</h3>
-      <p>Website concept for a Czech company that maps and protects water. The wordmark rises from behind a hill, service cards stack as you scroll, a map shows rivers and branches, and every page is prerendered.</p>
-      <p><b>Vite · JavaScript · GSAP · Lenis</b></p>
-      <p><a href="https://denysovski.github.io/Geoloa/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/Geoloa" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <a href="https://denysovski.github.io/ModernityRay/"><img src="assets/courtsy.jpg" width="100%" alt="COURTSY"></a>
+      <h3>COURTSY</h3>
+      <p>Website and booking system for a private sport club. Memberships, booking, events, e-shop and a checkout.</p>
+      <p><b>React · Vite · Router · Framer Motion</b></p>
+      <p><a href="https://denysovski.github.io/ModernityRay/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ModernityRay" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
   </tr>
 </table>
