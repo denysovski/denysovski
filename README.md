@@ -88,11 +88,11 @@ One-product drop store for a limited, numbered puffer jacket. Scroll-driven phot
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://denysovski.github.io/KDermaDentist/"><img src="https://github.com/user-attachments/assets/86b5cf1b-3bbe-41c8-960a-4668052c8478" width="100%" alt="K-DERMA"></a>
-      <h3>K-DERMA</h3>
-      <p>Brand identity, web design and development for an orthodontic clinic, with an admin dashboard for articles.</p>
-      <p><b>React · TypeScript · Tailwind · Express</b></p>
-      <p><a href="https://denysovski.github.io/KDermaDentist/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/KDermaDentist" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
+      <a href="https://denysovski.github.io/ModernityRay/"><img src="assets/courtsy.jpg" width="100%" alt="COURTSY"></a>
+      <h3>COURTSY</h3>
+      <p>Website and booking system for a private sport club. Memberships, booking, events, e-shop and a checkout.</p>
+      <p><b>React · Vite · Router · Framer Motion</b></p>
+      <p><a href="https://denysovski.github.io/ModernityRay/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ModernityRay" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://denysovski.github.io/HMOTA/"><img src="assets/hmota.jpg" width="100%" alt="HMOTA"></a>
@@ -115,18 +115,6 @@ Web app for social media posts that look like your brand. Pick one of 585 templa
 **HTML · CSS · JavaScript · Vercel**
 
 <p><a href="https://brandit-omega.vercel.app/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/BrandItApp" title="Repository"><img src="assets/buttons/repo-white.svg" height="32" alt="Repository"></a></p>
-
-<br>
-
-### COURTSY
-
-<a href="https://denysovski.github.io/ModernityRay/"><img src="assets/courtsy.jpg" width="100%" alt="COURTSY"></a>
-
-Website and booking system for a private sport club. Memberships, booking, events, e-shop and a checkout.
-
-**React · Vite · Router · Framer Motion**
-
-<p><a href="https://denysovski.github.io/ModernityRay/"><img src="assets/buttons/live-blue.svg" height="32" alt="Live"></a>&nbsp;<a href="https://github.com/denysovski/ModernityRay" title="Code"><img src="assets/buttons/repo-white.svg" height="32" alt="Code"></a></p>
 
 <br>
 
