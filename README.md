@@ -22,10 +22,10 @@ Currently studying **Web Technologies at UPCE** while actively taking on freelan
 
 ## Tech Stack
 
-- **Frontend** — React, TypeScript, JavaScript, Next.js, Astro, Vite, Tailwind CSS, GSAP, Three.js, HTML5, CSS3
+- **Frontend** — React, TypeScript, JavaScript, GSAP, Lenis, Three.js, HTML5, CSS3
 - **Design** — Figma, Adobe Photoshop, Canva
-- **AI & Tools** — Claude, AntiGravity, Cursor, Visual Studio Code, GitHub Copilot
-- **Other** — Networking, Cybersecurity basics, Database design, UML, Technical documentation, Agile
+- **AI & Tools** — Claude AI, UX/UI Guidelines, ProUI (My own Claude skillset)
+- **Other** — Networking, Cybersecurity, Database design, UML, Agile
 
 ## Latest Projects
 
