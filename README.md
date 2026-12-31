@@ -14,11 +14,11 @@ Currently studying **Web Technologies at UPCE** while actively taking on freelan
 
 ## What I Do
 
-- **Web Design** — modern UI/UX focused on minimalism and user experience
-- **Frontend Development** — fast, responsive, production ready web apps
-- **Brand Identity** — complete visual identity systems built from the roots
-- **Graphic Design** — digital assets, visual direction, marketing materials
-- **AI-Integrated Workflows** — AI at every step for smarter, faster results
+- **Web Design** 
+- **Frontend Development**
+- **Brand Identity**
+- **Graphic Design**
+- **AI-Integrated Workflows**
 
 ## Tech Stack
 
