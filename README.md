@@ -1,3 +1,5 @@
+<img width="3168" height="792" alt="LinkedIn banner" src="https://github.com/user-attachments/assets/106b5b67-d97f-45d6-b593-f1c0040df940" />
+
 ## About Me
 
 I specialize in building modern, performance optimized websites and crafting complete brand identities from scratch.
